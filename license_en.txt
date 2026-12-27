@@ -1,0 +1,7 @@
+﻿AGREEMENT — Chat Translator for Discord
+
+1. The app reads the open Discord window from the screen to draw a translation over it.
+2. For “#456” it watches only for that mark being typed, then replaces the text in the message box. Typed text is not stored.
+3. By default translation runs on your computer. If you turn off “Offline”, chat text is sent to Google and MyMemory.
+4. The app is not affiliated with or endorsed by Discord.
+5. The app is provided “as is”, without warranty.
